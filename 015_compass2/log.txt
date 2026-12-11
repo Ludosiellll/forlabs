@@ -1,0 +1,7 @@
+Pane 'MongoDB Compass' (L0, T23, R1920, B1032)
+Button 'Connections' (L0, T23, R78, B49)
+Button 'Edit' (L78, T23, R111, B49)
+Button 'View' (L111, T23, R149, B49)
+Button 'Help' (L149, T23, R186, B49)
+
+[17.9s]
