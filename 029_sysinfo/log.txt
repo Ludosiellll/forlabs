@@ -1,0 +1,3 @@
+[(983376, 'Settings', 'ApplicationFrameWindow', (47, 32, 1249, 966)), (262712, 'MongoDB Compass - localhost:27017/Databases', 'Chrome_WidgetWin_1', (247, 60, 1673, 953)), (131396, 'C:\\ProgramData\\GitHub\\HostedComputeAgent\\hosted-compute-agent', 'CASCADIA_HOSTING_WINDOW_CLASS', (-31993, -32000, -31847, -31972)), (65712, 'Program Manager', 'Progman', (0, 0, 1920, 1080))]
+
+[13.9s]
