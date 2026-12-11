@@ -1,0 +1,19 @@
+ Volume in drive C is Windows
+ Volume Serial Number is 4CDA-EECE
+
+ Directory of C:\Program Files\MongoDB\Server\9.0\bin
+
+12/11/2026  06:39 AM    <DIR>          .
+12/11/2026  06:39 AM    <DIR>          ..
+11/17/2026  03:21 AM             1,558 InstallCompass.ps1
+12/11/2026  06:45 AM               539 mongod.cfg
+11/17/2026  03:21 AM       169,361,408 mongod.exe
+11/17/2026  03:21 AM     1,401,565,184 mongod.pdb
+11/17/2026  03:21 AM       136,265,728 mongos.exe
+11/17/2026  03:21 AM       917,319,680 mongos.pdb
+               6 File(s)  2,624,514,097 bytes
+               2 Dir(s)  24,990,347,264 bytes free
+
+
+
+[5.3s]
