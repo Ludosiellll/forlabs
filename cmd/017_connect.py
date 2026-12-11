@@ -1,0 +1,5 @@
+act(("c", 1353, 753, 6))
+win32gui.ShowWindow(CH, win32con.SW_RESTORE); time.sleep(1)
+win32gui.MoveWindow(CH, 240, 60, 1440, 900, True); time.sleep(3)
+print(rect(CH))
+act(("s", "c03_connected"))
