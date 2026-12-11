@@ -1,0 +1,19 @@
+[(131396, 'C:\\ProgramData\\GitHub\\HostedComputeAgent\\hosted-compute-agent', 'CASCADIA_HOSTING_WINDOW_CLASS', (-31993, -32000, -31847, -31972)), (65712, 'Program Manager', 'Progman', (0, 0, 1920, 1080))]
+C:\Users\runneradmin\AppData\Local\MongoDBCompass\MongoDBCompass.exe
+C:\Users\runneradmin\AppData\Local\MongoDBCompass\app-1.53.4\MongoDBCompass.exe
+
+C:\Users\runneradmin\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\MongoDB Inc\MongoDB Compass.lnk
+C:\Users\runneradmin\Desktop\MongoDB Compass.lnk
+
+
+SERVICE_NAME: MongoDB 
+        TYPE               : 10  WIN32_OWN_PROCESS  
+        STATE              : 4  RUNNING 
+                                (STOPPABLE, NOT_PAUSABLE, ACCEPTS_PRESHUTDOWN)
+        WIN32_EXIT_CODE    : 0  (0x0)
+        SERVICE_EXIT_CODE  : 0  (0x0)
+        CHECKPOINT         : 0x0
+        WAIT_HINT          : 0x0
+
+
+[219.3s]
