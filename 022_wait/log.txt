@@ -1,0 +1,50 @@
+e.js v24.22.3, LE","os":{"name":"win32","architecture":"x64","version":"10.0.26100","type":"Windows_NT"}}}}
+{"t":{"$date":"2026-12-11T06:54:28.871+00:00"},"s":"I",  "c":"ACCESS",   "id":10483900,"ctx":"conn8","msg":"Connection not authenticating","attr":{"client":"127.0.0.1:64591","doc":{"application":{"name":"MongoDB Compass"},"driver":{"name":"nodejs","version":"7.5.0"},"platform":"Node.js v24.22.3, LE","os":{"name":"win32","architecture":"x64","version":"10.0.26100","type":"Windows_NT"}}}}
+{"t":{"$date":"2026-12-11T06:54:28.976+00:00"},"s":"I",  "c":"NETWORK",  "id":6788700, "ctx":"conn8","msg":"Received first command on ingress connection since session start or auth handshake","attr":{"elapsedMillis":104}}
+{"t":{"$date":"2026-12-11T06:54:28.976+00:00"},"s":"I",  "c":"NETWORK",  "id":22943,   "ctx":"listener","msg":"Connection accepted","attr":{"remote":"127.0.0.1:64592","isLoadBalanced":false,"isProxyUnixSock":false,"isPriority":false,"uuid":{"uuid":{"$uuid":"9f6f7de6-69b9-4d8a-bae6-b14fbede1552"}},"connectionId":9,"local":"127.0.0.1:27017","connectionCount":9}}
+{"t":{"$date":"2026-12-11T06:54:28.976+00:00"},"s":"I",  "c":"NETWORK",  "id":22943,   "ctx":"listener","msg":"Connection accepted","attr":{"remote":"127.0.0.1:64593","isLoadBalanced":false,"isProxyUnixSock":false,"isPriority":false,"uuid":{"uuid":{"$uuid":"4ca98440-8246-4fb1-97ea-6199e9daaca1"}},"connectionId":10,"local":"127.0.0.1:27017","connectionCount":10}}
+{"t":{"$date":"2026-12-11T06:54:28.979+00:00"},"s":"I",  "c":"NETWORK",  "id":51800,   "ctx":"conn9","msg":"client metadata","attr":{"remote":"127.0.0.1:64592","client":"conn9","negotiatedCompressors":[],"doc":{"application":{"name":"MongoDB Compass"},"driver":{"name":"nodejs","version":"7.5.0"},"platform":"Node.js v24.22.3, LE","os":{"name":"win32","architecture":"x64","version":"10.0.26100","type":"Windows_NT"}}}}
+{"t":{"$date":"2026-12-11T06:54:28.979+00:00"},"s":"I",  "c":"ACCESS",   "id":10483900,"ctx":"conn9","msg":"Connection not authenticating","attr":{"client":"127.0.0.1:64592","doc":{"application":{"name":"MongoDB Compass"},"driver":{"name":"nodejs","version":"7.5.0"},"platform":"Node.js v24.22.3, LE","os":{"name":"win32","architecture":"x64","version":"10.0.26100","type":"Windows_NT"}}}}
+{"t":{"$date":"2026-12-11T06:54:28.979+00:00"},"s":"I",  "c":"NETWORK",  "id":51800,   "ctx":"conn10","msg":"client metadata","attr":{"remote":"127.0.0.1:64593","client":"conn10","negotiatedCompressors":[],"doc":{"application":{"name":"MongoDB Compass"},"driver":{"name":"nodejs","version":"7.5.0"},"platform":"Node.js v24.22.3, LE","os":{"name":"win32","architecture":"x64","version":"10.0.26100","type":"Windows_NT"}}}}
+{"t":{"$date":"2026-12-11T06:54:28.979+00:00"},"s":"I",  "c":"ACCESS",   "id":10483900,"ctx":"conn10","msg":"Connection not authenticating","attr":{"client":"127.0.0.1:64593","doc":{"application":{"name":"MongoDB Compass"},"driver":{"name":"nodejs","version":"7.5.0"},"platform":"Node.js v24.22.3, LE","os":{"name":"win32","architecture":"x64","version":"10.0.26100","type":"Windows_NT"}}}}
+{"t":{"$date":"2026-12-11T06:54:28.981+00:00"},"s":"I",  "c":"NETWORK",  "id":6788700, "ctx":"conn9","msg":"Received first command on ingress connection since session start or auth handshake","attr":{"elapsedMillis":2}}
+{"t":{"$date":"2026-12-11T06:54:39.373+00:00"},"s":"I",  "c":"NETWORK",  "id":22943,   "ctx":"listener","msg":"Connection accepted","attr":{"remote":"127.0.0.1:64595","isLoadBalanced":false,"isProxyUnixSock":false,"isPriority":false,"uuid":{"uuid":{"$uuid":"ad03242d-afad-4457-b3e0-3021b41ceaf4"}},"connectionId":11,"local":"127.0.0.1:27017","connectionCount":11}}
+{"t":{"$date":"2026-12-11T06:54:39.374+00:00"},"s":"I",  "c":"NETWORK",  "id":51800,   "ctx":"conn11","msg":"client metadata","attr":{"remote":"127.0.0.1:64595","client":"conn11","negotiatedCompressors":[],"doc":{"application":{"name":"MongoDB Compass"},"driver":{"name":"nodejs","version":"7.5.0"},"platform":"Node.js v24.22.3, LE","os":{"name":"win32","architecture":"x64","version":"10.0.26100","type":"Windows_NT"}}}}
+{"t":{"$date":"2026-12-11T06:54:39.374+00:00"},"s":"I",  "c":"ACCESS",   "id":10483900,"ctx":"conn11","msg":"Connection not authenticating","attr":{"client":"127.0.0.1:64595","doc":{"application":{"name":"MongoDB Compass"},"driver":{"name":"nodejs","version":"7.5.0"},"platform":"Node.js v24.22.3, LE","os":{"name":"win32","architecture":"x64","version":"10.0.26100","type":"Windows_NT"}}}}
+{"t":{"$date":"2026-12-11T06:55:04.508+00:00"},"s":"I",  "c":"WTCHKPT",  "id":22430,   "ctx":"Checkpointer","msg":"WiredTiger message","attr":{"message":{"ts_sec":1796972104,"ts_usec":508253,"thread":"1764:2948","session_name":"WT_SESSION.checkpoint","category":"WT_VERB_CHECKPOINT_PROGRESS","log_id":1000000,"category_id":8,"verbose_level":"INFO","verbose_level_id":0,"msg":"saving checkpoint snapshot min: 43, snapshot max: 43 snapshot count: 0, oldest timestamp: (0, 0) , meta checkpoint timestamp: (0, 0) base write gen: 1"}}}
+
+# mongod.conf
+
+# for documentation of all options, see:
+#   http://docs.mongodb.org/manual/reference/configuration-options/
+
+# Where and how to store data.
+storage:
+  dbPath: C:\Program Files\MongoDB\Server\9.0\data
+
+# where to write logging data.
+systemLog:
+  destination: file
+  logAppend: true
+  path: C:\Program Files\MongoDB\Server\9.0\log\mongod.log
+
+# network interfaces
+net:
+  port: 27017
+  bindIp: 127.0.0.1
+#processManagement:
+
+#security:
+
+#operationProfiling:
+
+#replication:
+
+#sharding:
+
+## Enterprise-Only Options:
+
+#auditLog:
+
+
+[10.3s]
