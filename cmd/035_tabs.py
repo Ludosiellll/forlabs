@@ -1,0 +1,5 @@
+l, t, r, b = rect(CH)
+mouse.move(coords=(l + 530, t + 76)); time.sleep(1)
+act(("s", "x_hover"))
+mouse.click(button="middle", coords=(l + 530, t + 76)); time.sleep(1.5)
+act(("M", 1400, 850), ("s", "x_tabs2"))
