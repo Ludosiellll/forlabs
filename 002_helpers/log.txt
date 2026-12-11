@@ -1,0 +1,16 @@
+modes [(640, 480), (800, 600), (1024, 768), (1152, 864), (1280, 720), (1280, 800), (1280, 1024), (1366, 768), (1440, 900), (1600, 900), (1600, 1200), (1680, 1050), (1920, 1080)]
+current 1024 768
+change (1920, 1080) 0
+
+
+Caption        : Microsoft Windows Server 2025 Datacenter
+OSArchitecture : 64-bit
+Version        : 10.0.26100
+MUILanguages   : {en-US}
+
+
+
+
+[(131396, 'C:\\ProgramData\\GitHub\\HostedComputeAgent\\hosted-compute-agent', 'CASCADIA_HOSTING_WINDOW_CLASS', (47, 37, 1077, 665)), (65712, 'Program Manager', 'Progman', (0, 0, 1920, 1080))]
+
+[2.9s]
