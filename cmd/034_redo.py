@@ -1,0 +1,7 @@
+act(("C", 800, 700, 1))
+paste("db.dropDatabase()"); enter(); time.sleep(3)
+act(("s", "x_drop"))
+keyboard.send_keys("^w"); time.sleep(1.5)
+keyboard.send_keys("^w"); time.sleep(1.5)
+keyboard.send_keys("^w"); time.sleep(1.5)
+act(("M", 1400, 850), ("s", "x_tabs"))
