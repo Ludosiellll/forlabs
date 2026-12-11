@@ -1,0 +1,39 @@
+Traceback (most recent call last):
+  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\pywinauto\application.py", line 250, in __resolve_control
+    ctrl = wait_until_passes(
+           ^^^^^^^^^^^^^^^^^^
+  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\pywinauto\timings.py", line 458, in wait_until_passes
+    raise err
+pywinauto.timings.TimeoutError
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "D:\a\forlabs\forlabs\agent.py", line 65, in <module>
+    exec(compile(code, n, "exec"), G)
+  File "cmd/007_complete.py", line 2, in <module>
+  File "cmd/006_license.py", line 12, in dump
+  File "cmd/006_license.py", line 10, in kids
+  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\pywinauto\application.py", line 396, in __getattribute__
+    ctrls = self.__resolve_control(self.criteria)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\pywinauto\application.py", line 261, in __resolve_control
+    raise e.original_exception
+  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\pywinauto\timings.py", line 436, in wait_until_passes
+    func_val = func(*args, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\pywinauto\application.py", line 203, in __get_ctrl
+    dialog = self.backend.generic_wrapper_class(findwindows.find_element(**criteria[0]))
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\pywinauto\controls\hwndwrapper.py", line 180, in __new__
+    return super(HwndWrapper, cls)._create_wrapper(cls, element, HwndWrapper)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\pywinauto\base_wrapper.py", line 129, in _create_wrapper
+    obj.__init__(element_info)
+  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\pywinauto\controls\hwndwrapper.py", line 1496, in __init__
+    HwndWrapper.__init__(self, hwnd)
+  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\pywinauto\controls\hwndwrapper.py", line 201, in __init__
+    raise InvalidWindowHandle(self.handle)
+pywinauto.controls.hwndwrapper.InvalidWindowHandle: Handle 458860 is not a vaild window handle
+
+[37.6s]
