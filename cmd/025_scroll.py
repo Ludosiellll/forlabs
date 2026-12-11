@@ -1,0 +1,5 @@
+l, t, r, b = rect(CH)
+mouse.scroll(coords=(l + 800, t + 500), wheel_dist=-10); time.sleep(1.5)
+act(("s", "c08b"))
+mouse.scroll(coords=(l + 800, t + 500), wheel_dist=-10); time.sleep(1.5)
+act(("s", "c08c"))
