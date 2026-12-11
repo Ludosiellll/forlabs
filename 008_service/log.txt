@@ -1,0 +1,37 @@
+[(328038, 'MongoDB 9.0.9 2008R2Plus SSL (64 bit) Service Customization', 'MsiDialogNoCloseClass', (712, 321, 1207, 708))]
+Button '< &Back' (L965, T672, R1039, B694) True
+Button '&Next >' (L1038, T672, R1112, B694) True
+Button 'Cancel' (L1125, T672, R1199, B694) True
+Button 'Install MongoD as a Service' (L723, T411, R899, B435) True
+Button '' (L739, T429, R992, B487) True
+Button 'Run service as Network Service user' (L739, T431, R984, B455) True
+Button 'Run service as a local or domain user:' (L739, T453, R984, B477) True
+RichEdit20W '.' (L878, T477, R1012, B497) False
+RichEdit20W 'MongoDB' (L878, T501, R1012, B521) False
+Edit '' (L878, T525, R1012, B545) False
+RichEdit20W 'MongoDB' (L843, T561, R983, B581) True
+RichEdit20W 'C:\\Program Files\\MongoDB\\Server\\9.0\\data\\' (L843, T597, R1159, B617) True
+RichEdit20W 'C:\\Program Files\\MongoDB\\Server\\9.0\\log\\' (L843, T627, R1160, B647) True
+Static 'Service Configuration' (L723, T357, R885, B377) True
+Static 'Specify optional settings to configure MongoDB as a service.' (L743, T377, R1203, B390) True
+Static '' (L713, T405, R1204, B407) False
+Static '' (L713, T659, R1204, B661) False
+Static 'Account Name:' (L763, T501, R864, B521) False
+Static 'Account Domain:' (L763, T477, R864, B497) False
+Static 'Account Password:' (L763, T525, R864, B545) False
+Static 'Service Name:' (L743, T561, R825, B581) True
+Static 'Data Directory:' (L743, T597, R828, B617) True
+Static 'Log Directory:' (L743, T627, R825, B647) True
+[(524626, 'MongoDB Compass', 'MsiDialogCloseClass', (712, 321, 1207, 708))]
+Static 'WixUI_Bmp_Banner' (L713, T347, R1206, B405) False
+Button 'Install MongoDB Compass' (L733, T671, R933, B693) True
+Button '&Back' (L953, T671, R1027, B693) True
+Button '&Next' (L1027, T671, R1101, B693) True
+Button 'Cancel' (L1118, T671, R1192, B693) True
+Static 'MongoDB Compass is the official graphical user interface for MongoDB.' (L746, T377, R1119, B397) True
+Static 'Install MongoDB Compass' (L733, T355, R999, B375) True
+Static '' (L713, T659, R1204, B661) False
+Static '' (L713, T405, R1204, B407) False
+Static 'By checking below this installer will automatically download and install the latest versio' (L746, T413, R1119, B453) True
+
+[4.6s]
