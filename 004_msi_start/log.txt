@@ -1,0 +1,11 @@
+[(197088, 'MongoDB 9.0.9 2008R2Plus SSL (64 bit) Setup', 'MsiDialogCloseClass', (712, 321, 1207, 708))]
+Button '&Next' (L1027, T671, R1101, B693) True
+Button 'Cancel' (L1118, T671, R1192, B693) True
+Static 'WixUI_Bmp_Dialog' (L713, T347, R1206, B659) False
+Button '&Back' (L953, T671, R1027, B693) False
+Static 'The Setup Wizard will install MongoDB 9.0.9 2008R2Plus SSL (64 bit) on your computer. Click Next to continue or Cancel to exit the Setup Wizard.' (L893, T453, R1186, B533) True
+Static 'Welcome to the MongoDB 9.0.9 2008R2Plus SSL (64 bit) Setup Wizard' (L893, T373, R1186, B453) True
+Static '' (L713, T659, R1204, B661) False
+Static 'The Setup Wizard will update MongoDB 9.0.9 2008R2Plus SSL (64 bit) on your computer. Click Next to continue or Cancel to exit the Setup Wizard.' (L893, T453, R1186, B533) True
+
+[7.5s]
