@@ -1,0 +1,7 @@
+Traceback (most recent call last):
+  File "D:\a\forlabs\forlabs\agent.py", line 65, in <module>
+    exec(compile(code, n, "exec"), G)
+  File "cmd/000_helpers.py", line 37, in <module>
+NameError: name 'G' is not defined
+
+[0.0s]
