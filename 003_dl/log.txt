@@ -1,0 +1,8 @@
+9.0.9 base https://fastdl.mongodb.org/windows/mongodb-windows-x86_64-9.0.9-signed.msi
+9.0.9 enterprise https://downloads.mongodb.com/windows/mongodb-windows-x86_64-enterprise-9.0.9-signed.msi
+9.0.8 base https://fastdl.mongodb.org/windows/mongodb-windows-x86_64-9.0.8-signed.msi
+9.0.8 enterprise https://downloads.mongodb.com/windows/mongodb-windows-x86_64-enterprise-9.0.8-signed.msi
+BEST ('9.0.9', 'https://fastdl.mongodb.org/windows/mongodb-windows-x86_64-9.0.9-signed.msi')
+C:\Users\runneradmin\Downloads\mongodb-windows-x86_64-9.0.9-signed.msi 973565952
+
+[10.5s]
