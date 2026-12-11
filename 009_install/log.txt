@@ -1,0 +1,18 @@
+Button '&Install' (L995, T671, R1101, B693) True
+Button 'Cancel' (L1118, T671, R1192, B693) True
+Button '&Back' (L921, T671, R995, B693) True
+Static 'WixUI_Bmp_Banner' (L713, T347, R1206, B405) False
+Static '' (L713, T659, R1204, B661) False
+Static '' (L713, T405, R1204, B407) False
+Static 'Ready to install MongoDB 9.0.9 2008R2Plus SSL (64 bit)' (L733, T367, R1133, B387) True
+Static 'Click Install to begin the installation. Click Back to review or change any of your instal' (L746, T440, R1172, B546) True
+Button '&Finish' (L1027, T671, R1101, B693) True
+Button 'Cancel' (L1118, T671, R1192, B693) False
+Static 'WixUI_Bmp_Dialog' (L713, T347, R1206, B659) False
+Button '&Back' (L953, T671, R1027, B693) False
+Static 'Click the Finish button to exit the Setup Wizard.' (L893, T440, R1186, B493) True
+Static 'Completed the MongoDB 9.0.9 2008R2Plus SSL (64 bit) Setup Wizard' (L893, T373, R1186, B453) True
+Static '' (L713, T659, R1204, B661) False
+[(262286, 'MongoDB 9.0.9 2008R2Plus SSL (64 bit) Setup', 'MsiDialogCloseClass', (712, 321, 1207, 708)), (66104, 'MongoDB Compass', 'Chrome_WidgetWin_1', (251, 96, 1669, 929)), (131396, 'C:\\ProgramData\\GitHub\\HostedComputeAgent\\hosted-compute-agent', 'CASCADIA_HOSTING_WINDOW_CLASS', (-31993, -32000, -31847, -31972)), (65712, 'Program Manager', 'Progman', (0, 0, 1920, 1080))]
+
+[340.9s]
