@@ -1,0 +1,4 @@
+CUS {'_id': ObjectId('6b1ba3b2591f477ee75a2b41'), 'fio': 'Иванов Алексей Петрович', 'address': 'г. Бобруйск, ул. Советская, 15', 'phone': '+375 29 123-45-67'}
+[{'_id': ObjectId('6b1ba3cc591f477ee75a2b45'), 'receipt_number': 1, 'sale_date': '2023-11-02', 'component': 'Процессор Core i5-12400F', 'quantity': 1, 'customer_id': ObjectId('6b1ba3b2591f477ee75a2b41')}]
+
+[63.9s]
