@@ -1,0 +1,12 @@
+9.0.9 base https://fastdl.mongodb.org/windows/mongodb-windows-x86_64-9.0.9-signed.msi
+9.0.9 enterprise https://downloads.mongodb.com/windows/mongodb-windows-x86_64-enterprise-9.0.9-signed.msi
+9.0.8 base https://fastdl.mongodb.org/windows/mongodb-windows-x86_64-9.0.8-signed.msi
+9.0.8 enterprise https://downloads.mongodb.com/windows/mongodb-windows-x86_64-enterprise-9.0.8-signed.msi
+BEST ('9.0.9', 'https://fastdl.mongodb.org/windows/mongodb-windows-x86_64-9.0.9-signed.msi')
+Traceback (most recent call last):
+  File "D:\a\forlabs\forlabs\agent.py", line 65, in <module>
+    exec(compile(code, n, "exec"), G)
+  File "cmd/001_find_msi.py", line 17, in <module>
+NameError: name 'G' is not defined
+
+[10.7s]
