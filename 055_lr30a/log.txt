@@ -1,0 +1,9 @@
+{'_id': ObjectId('6b1ba05957f0186177ccd017'), 'name': 'Процессор Core i5-12400F', 'manufacturer': 'Intel', 'price': 245, 'warranty_months': 36}
+{'_id': ObjectId('6b1ba1c7591f477ee75a2b2c'), 'name': 'Видеокарта GeForce RTX 3060', 'price': 684.0, 'in_stock': True}
+{'_id': ObjectId('6b1ba1f9591f477ee75a2b2d'), 'name': 'Оперативная память DDR4 16 ГБ', 'price': 95.0, 'in_stock': True}
+{'_id': ObjectId('6b1ba21c591f477ee75a2b2e'), 'name': 'SSD-накопитель 512 ГБ', 'price': 110.0, 'in_stock': False}
+{'_id': ObjectId('6b1ba264591f477ee75a2b30'), 'name': 'Материнская плата B550', 'manufacturer': 'ASUS', 'price': 210.0, 'in_stock': True, 'ports': ['USB 3.2', 'HDMI', 'DisplayPort', 'M.2'], 'specs': {'socket': 'AM4', 'form_factor': 'ATX', 'ram_slots': 4}}
+{'_id': ObjectId('6b1ba273591f477ee75a2b32'), 'name': 'Блок питания 650 Вт', 'manufacturer': 'Chieftec', 'price': 129.0, 'in_stock': True, 'connectors': ['24-pin ATX', '8-pin CPU', 'PCIe 6+2', 'SATA'], 'dimensions': {'width_mm': 150, 'height_mm': 86, 'depth_mm': 140}}
+DEP {'_id': ObjectId('6b1ba2bf591f477ee75a2b36'), 'dept_name': 'Отдел разработки ИТ', 'room': 'Кабинет 404'}
+
+[35.3s]
