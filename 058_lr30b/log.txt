@@ -1,0 +1,3 @@
+{'_id': ObjectId('6b1ba339591f477ee75a2b3d'), 'name': 'Процессор Ryzen 5 5600', 'price': 260.0, 'in_stock': True, 'manufacturer': {'name': 'AMD', 'country': 'США', 'website': 'amd.com'}}
+
+[21.9s]
