@@ -1,0 +1,15 @@
+Button 'C&omplete' (L766, T433, R872, B455) True
+Button 'C&ustom' (L766, T504, R872, B526) True
+Button '&Back' (L953, T671, R1027, B693) True
+Button '&Next' (L1027, T671, R1101, B693) False
+Button 'Cancel' (L1118, T671, R1192, B693) True
+Static 'WixUI_Bmp_Banner' (L713, T347, R1206, B405) False
+SysLink 'The Mongo Shell must be installed separately for Windows installations. <a href="https://w' (L766, T575, R1166, B615) True
+Static 'Choose the setup type that best suits your needs' (L746, T377, R1119, B397) True
+Static 'Choose Setup Type' (L733, T355, R999, B375) True
+Static '' (L713, T659, R1204, B661) False
+Static '' (L713, T405, R1204, B407) False
+Static 'All program features will be installed. Requires the most disk space. Recommended for most' (L793, T460, R1166, B486) True
+Static 'Allows users to choose which program features will be installed and where they will be ins' (L793, T531, R1166, B571) True
+
+[5.2s]
