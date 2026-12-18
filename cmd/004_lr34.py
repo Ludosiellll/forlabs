@@ -1,0 +1,17 @@
+# ЛР 34: интерактивное меню на Python + pymongo
+MAIN = 'import sys\nfrom pymongo import MongoClient\n\n# 1. Подключение к серверу и базе данных магазина\ntry:\n    client = MongoClient("mongodb://localhost:27017")\n    db = client["component_shop_db"]\n    collection = db["components"]\n    print("Успешное подключение к серверу MongoDB!")\nexcept Exception as e:\n    print("Ошибка подключения:", e)\n    sys.exit()\n\n\ndef show_menu():\n    print("\\n=== МАГАЗИН КОМПЛЕКТУЮЩИХ ===")\n    print("1. Показать все комплектующие")\n    print("2. Добавить комплектующее")\n    print("3. Изменить цену комплектующего")\n    print("4. Выход из программы")\n\n\nwhile True:\n    show_menu()\n    choice = input("\\nВыберите действие (1-4): ")\n\n    if choice == "1":\n        # ПОИСК И ВЫВОД ВСЕХ ДОКУМЕНТОВ\n        print("\\n--- Комплектующие в коллекции: ---")\n        for doc in collection.find():\n            print(f"{doc.get(\'name\')} | "\n                  f"Цена: {doc.get(\'price\')} руб.")\n\n    elif choice == "2":\n        # ДОБАВЛЕНИЕ ДОКУМЕНТА\n        name = input("Название комплектующего: ")\n        maker = input("Производитель: ")\n        price = int(input("Цена (число): "))\n        new_doc = {"name": name, "manufacturer": maker,\n                   "price": price, "in_stock": True}\n        collection.insert_one(new_doc)\n        print("Успешно! Документ добавлен на сервер.")\n\n    elif choice == "3":\n        # ИЗМЕНЕНИЕ ЦЕНЫ ОПЕРАТОРОМ $set\n        target = input("Название для изменения цены: ")\n        new_price = int(input("Новая цена: "))\n        result = collection.update_one(\n            {"name": target},\n            {"$set": {"price": new_price}})\n        if result.modified_count > 0:\n            print("Успешно! Данные обновлены в базе.")\n        else:\n            print("Комплектующее не найдено.")\n\n    elif choice == "4":\n        print("\\nПрограмма завершена. До свидания!")\n        client.close()\n        break\n\n    else:\n        print("Некорректный ввод! Выберите пункт 1-4.")\n'
+pathlib.Path(r"C:\Labs\lr34").mkdir(exist_ok=True)
+pathlib.Path(r"C:\Labs\lr34\main.py").write_text(MAIN, encoding="utf-8")
+H = console("lr34", r"C:\Labs\lr34", cols=100, lines=58)
+line("python -m pip install pymongo", 25)
+wshot("c1_pip", H)
+line("cls", 1)
+line("python main.py", 4)
+tline("2", 1.5); tline("Кулер DeepCool AK400", 1); tline("DeepCool", 1); tline("89", 2)
+tline("3", 1.5); tline("Кулер DeepCool AK400", 1); tline("85", 2)
+wshot("c2_add_update", H)
+tline("1", 2.5)
+wshot("c3_list", H)
+tline("4", 2)
+wshot("c4_exit", H)
+line("exit", 1)
