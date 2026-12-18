@@ -1,0 +1,34 @@
+[SC] QueryServiceConfig SUCCESS
+
+SERVICE_NAME: MongoDB
+        TYPE               : 10  WIN32_OWN_PROCESS 
+        START_TYPE         : 2   AUTO_START
+        ERROR_CONTROL      : 1   NORMAL
+        BINARY_PATH_NAME   : "C:\Program Files\MongoDB\Server\9.0\bin\mongod.exe" --config "C:\Program Files\MongoDB\Server\9.0\bin\mongod.cfg" --service
+        LOAD_ORDER_GROUP   : 
+        TAG                : 0
+        DISPLAY_NAME       : MongoDB Server (MongoDB)
+        DEPENDENCIES       : 
+        SERVICE_START_NAME : NT AUTHORITY\NetworkService
+  rc= 0
+9.0.9
+  rc= 0
+100007
+  rc= 0
+{
+  acknowledged: true,
+  deletedCount: 100000
+}
+7
+[
+  {
+    v: 2,
+    key: {
+      _id: 1
+    },
+    name: '_id_'
+  }
+]
+  rc= 0
+
+[60.8s]
