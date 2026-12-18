@@ -1,0 +1,89 @@
+
+
+Name   : MongoDB
+Status : Stopped
+
+
+
+  rc= 0
+MSI ('9.0.9', 'https://fastdl.mongodb.org/windows/mongodb-windows-x86_64-9.0.9-signed.msi')
+
+
+Name   : MongoDB
+Status : Running
+
+
+
+  rc= 0
+mongosh C:\mongosh\mongosh-2.14.4-win32-x64\bin\mongosh.exe
+2.14.4
+  rc= 0
+db version v7.0.50
+Build Info: {
+    "version": "7.0.50",
+    "gitVersion": "1d048c2294aeba3b4fb21b8d1de1ed1735750a77",
+    "modules": [],
+    "allocator": "tcmalloc",
+    "environment": {
+        "distmod": "windows",
+        "distarch": "x86_64",
+        "target_arch": "x86_64"
+    }
+}
+  rc= 0
+
+Name
+----
+7.0 
+9.0 
+
+
+  rc= 0
+4.20.3 3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]
+  rc= 0
+8.0.134 [C:\Program Files\dotnet\sdk]
+8.0.206 [C:\Program Files\dotnet\sdk]
+8.0.319 [C:\Program Files\dotnet\sdk]
+8.0.428 [C:\Program Files\dotnet\sdk]
+9.0.124 [C:\Program Files\dotnet\sdk]
+9.0.205 [C:\Program Files\dotnet\sdk]
+9.0.321 [C:\Program Files\dotnet\sdk]
+10.0.116 [C:\Program Files\dotnet\sdk]
+10.0.204 [C:\Program Files\dotnet\sdk]
+10.0.303 [C:\Program Files\dotnet\sdk]
+10.0.405 [C:\Program Files\dotnet\sdk]
+11.0.101 [C:\Program Files\dotnet\sdk]
+  rc= 0
+[
+  {
+    name: 'Процессор Core i5-12400F',
+    price: 245
+  },
+  {
+    name: 'Видеокарта GeForce RTX 3060',
+    price: 684
+  },
+  {
+    name: 'Оперативная память DDR4 16 ГБ',
+    price: 95
+  },
+  {
+    name: 'SSD-накопитель 512 ГБ',
+    price: 105
+  },
+  {
+    name: 'Материнская плата B550',
+    price: 210
+  },
+  {
+    name: 'Блок питания 650 Вт',
+    price: 129
+  },
+  {
+    name: 'Процессор Ryzen 5 5600',
+    price: 260
+  }
+]
+  rc= 0
+
+[50.0s]
