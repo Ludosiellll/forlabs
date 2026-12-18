@@ -1,0 +1,27 @@
+The template "Console App" was created successfully.
+
+Processing post-creation actions...
+Restoring C:\Labs\ComponentShopApp\ComponentShopApp.csproj:
+  Determining projects to restore...
+  Restored C:\Labs\ComponentShopApp\ComponentShopApp.csproj (in 140 ms).
+Restore succeeded.
+
+
+  rc= 0
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="MongoDB.Driver" Version="3.14.2" />
+  </ItemGroup>
+
+</Project>
+  rc= 0
+
+[219.5s]
