@@ -1,0 +1,26 @@
+100007
+  rc= 0
+{
+  acknowledged: true,
+  deletedCount: 100000
+}
+7
+[
+  {
+    v: 2,
+    key: {
+      _id: 1
+    },
+    name: '_id_'
+  },
+  {
+    v: 2,
+    key: {
+      name: 1
+    },
+    name: 'name_1'
+  }
+]
+  rc= 0
+
+[62.4s]
