@@ -353,7 +353,7 @@ public static class Lab4Builder
             BuildScene();
             return;
         }
-        if (Step < 0 || EditorApplication.isCompiling) return;
+        if (Step < 0 || EditorApplication.isCompiling || ShaderUtil.anythingCompiling) return;
         if (EditorApplication.timeSinceStartup < next) return;
         // Шаги 100 и дальше выполняются только в режиме игры
         if (Step >= 100 && !EditorApplication.isPlaying) return;
