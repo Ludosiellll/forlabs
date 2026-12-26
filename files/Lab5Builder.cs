@@ -149,12 +149,18 @@ public static class Lab5Builder
         switch (step)
         {
             case 0:
-                Selection.activeGameObject = GameObject.Find("Player");
+                var player = GameObject.Find("Player");
+                Selection.activeGameObject = player;
+                EditorGUIUtility.PingObject(player);
+                // Сворачиваем отрисовку, чтобы в инспекторе были видны Rigidbody и скрипт
+                InternalEditorUtility.SetIsInspectorExpanded(player.GetComponent<MeshFilter>(), false);
+                InternalEditorUtility.SetIsInspectorExpanded(player.GetComponent<MeshRenderer>(), false);
+                ActiveEditorTracker.sharedTracker.ForceRebuild();
                 if (SceneView.lastActiveSceneView != null)
                 {
                     SceneView.lastActiveSceneView.in2DMode = false;
                     SceneView.lastActiveSceneView.Focus();
-                    SceneView.lastActiveSceneView.LookAt(Vector3.zero, Quaternion.Euler(40, 0, 0), 9f, false, true);
+                    SceneView.lastActiveSceneView.LookAt(Vector3.zero, Quaternion.Euler(32, 35, 0), 8f, false, true);
                 }
                 break;
             case 1:
@@ -172,7 +178,7 @@ public static class Lab5Builder
             case 100: FocusGame(); Wait(2); break;
             case 101: ShotEditor("3"); break;
             // Толкаем шар в пирамиду из ящиков
-            case 102: Ball.AddForce(new Vector3(0, 0, 9), ForceMode.Impulse); Wait(1.2); break;
+            case 102: Ball.AddForce(new Vector3(0, 0, 14), ForceMode.Impulse); Wait(0.75); break;
             case 103: ShotEditor("4"); break;
             case 104: Finish(); break;
         }
