@@ -1,0 +1,8 @@
+True
+ЛР 5: сцена собрана.
+[Worker0] Imported GUID: f79c84772bc81844fb9e662249f1e400 - Path: Packages/com.unity.collab-proxy/Editor/UI/CheckUnityException.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '5aec9e6a8498dc44368d567331898835') in 0.121247 seconds
+Скриншоты сохранены: C:\Labs\Lab5\Скриншоты
+81844fb9e662249f1e400 - Path: Packages/com.unity.collab-proxy/Editor/UI/CheckUnityException.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '5aec9e6a8498dc44368d567331898835') in 0.121247 seconds
+Скриншоты сохранены: C:\Labs\Lab5\Скриншоты
+
+[43.7s]
