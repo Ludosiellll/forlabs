@@ -1,0 +1,10 @@
+def rc(x, y):
+    win32api.SetCursorPos((x, y)); time.sleep(0.4)
+    win32api.mouse_event(8, 0, 0); time.sleep(0.12); win32api.mouse_event(16, 0, 0); time.sleep(0.7)
+big("Lab4"); click(925, 61); time.sleep(5)
+win32api.SetCursorPos((1127, 296)); time.sleep(0.3)
+win32api.mouse_event(2, 0, 0); time.sleep(0.12); win32api.mouse_event(4, 0, 0); time.sleep(0.6); screen("m1")
+rc(1066, 543); rc(914, 568); rc(1127, 296); screen("m2")
+rc(1127, 296); rc(962, 567); rc(663, 500); screen("m3")
+rc(663, 483); rc(1010, 567); rc(865, 422); time.sleep(1); screen("m4")
+time.sleep(5.5); screen("m5"); click(925, 61); time.sleep(3); print(errs("Lab4")[-400:])
