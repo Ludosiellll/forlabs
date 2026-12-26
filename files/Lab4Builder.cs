@@ -218,7 +218,9 @@ public static class Lab4Builder
         ui.slotPrefab = prefab;
 
         var icon = UI("IconSelected", canvas.transform, Vector2.zero, Vector2.zero, new Vector2(0, 1), Vector2.zero, new Vector2(44, 44));
-        icon.gameObject.AddComponent<Image>().preserveAspect = true;
+        var iconImage = icon.gameObject.AddComponent<Image>();
+        iconImage.preserveAspect = true;
+        iconImage.enabled = false;
         icon.gameObject.AddComponent<SelectedCursorUI>();
 
         var es = new GameObject("EventSystem", typeof(EventSystem), typeof(InputSystemUIInputModule));

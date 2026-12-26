@@ -1,0 +1,5 @@
+put("Lab4Builder.cs", 4); big("Lab4"); keyboard.send_keys("^r"); time.sleep(12)
+menu(1); time.sleep(7); menu(2)
+print(waitlog("Lab4", "Скриншоты сохранены", 45)); time.sleep(1); screen("a"); print(errs("Lab4"))
+S = pathlib.Path(r"C:\Labs\Lab4\Скриншоты")
+for f in S.glob("*.png"): (D / ("s" + f.name)).write_bytes(f.read_bytes())
