@@ -11,7 +11,25 @@ env:
   PYTHONUTF8: "1"
   PYTHONIOENCODING: utf-8
 jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - name: shape
+        env:
+          U_MAIL: ${{ secrets.UNITY_EMAIL }}
+          U_PASS: ${{ secrets.UNITY_PASSWORD }}
+        run: |
+          python3 - <<'PY'
+          import os
+          m, p = os.environ["U_MAIL"], os.environ["U_PASS"]
+          print("RESULT mail looks like address:", m.strip().count("@") == 1 and " " not in m.strip())
+          print("RESULT mail outer spaces:", m != m.strip())
+          print("RESULT pass outer spaces:", p != p.strip())
+          print("RESULT same value in both:", m.strip() == p.strip())
+          PY
   run:
+    needs: check
+    if: contains(github.event.head_commit.message, '[run]')
     runs-on: windows-latest
     timeout-minutes: 180
     steps:
@@ -33,10 +51,12 @@ jobs:
         run: |
           if (-not $env:U_MAIL) { 'no account'; exit 0 }
           $c = 'C:\Unity\Editor\Data\Resources\Licensing\Client\Unity.Licensing.Client.exe'
-          & $c --activate-ulf --include-personal --username $env:U_MAIL --password $env:U_PASS
-          "exit $LASTEXITCODE"
-          & $c --showEntitlements
-          exit 0
+          & $c --activate-ulf --include-personal --username $env:U_MAIL.Trim() --password $env:U_PASS.Trim()
+          $rc = $LASTEXITCODE
+          "exit $rc"
+          "mail: has @ = $($env:U_MAIL.Contains('@')); outer spaces = $($env:U_MAIL -ne $env:U_MAIL.Trim())"
+          "pass: outer spaces = $($env:U_PASS -ne $env:U_PASS.Trim())"
+          exit $rc
       - name: agent
         shell: pwsh
         run: python agent.py
@@ -48,5 +68,5 @@ jobs:
           U_PASS: ${{ secrets.UNITY_PASSWORD }}
         run: |
           if (-not $env:U_MAIL) { exit 0 }
-          & 'C:\Unity\Editor\Data\Resources\Licensing\Client\Unity.Licensing.Client.exe' --return-ulf --username $env:U_MAIL --password $env:U_PASS
+          & 'C:\Unity\Editor\Data\Resources\Licensing\Client\Unity.Licensing.Client.exe' --return-ulf --username $env:U_MAIL.Trim() --password $env:U_PASS.Trim()
           exit 0
