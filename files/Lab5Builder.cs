@@ -178,7 +178,7 @@ public static class Lab5Builder
             case 100: FocusGame(); Wait(2); break;
             case 101: ShotEditor("3"); break;
             // Толкаем шар в пирамиду из ящиков
-            case 102: Ball.AddForce(new Vector3(0, 0, 14), ForceMode.Impulse); Wait(0.75); break;
+            case 102: Ball.AddForce(new Vector3(0, 0, 14), ForceMode.Impulse); Wait(1.6); break;
             case 103: ShotEditor("4"); break;
             case 104: Finish(); break;
         }
