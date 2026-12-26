@@ -1,0 +1,5 @@
+True
+[(66572, 'Administrator: Lab5 - game - Windows, Mac, Linux - Unity 6.6 (6000.6.4f1) <DX11>'), (393738, 'Administrator: Lab4 - SampleScene - Windows, Mac, Linux - Unity 6.6 (6000.6.4f1) <DX11>'), (1180122, 'Скриншоты - File Explorer'), (131404, 'C:\\ProgramData\\GitHub\\HostedComputeAgent\\hosted-compute-agent'), (65724, 'Program Manager')]
+ЛР 5: сцена собрана.
+
+[27.9s]
