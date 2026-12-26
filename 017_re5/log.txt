@@ -1,0 +1,16 @@
+2 5
+Traceback (most recent call last):
+  File "D:\a\forlabs\forlabs\agent.py", line 65, in <module>
+    exec(compile(code, n, "exec"), G)
+  File "cmd/017_re5.py", line 14, in <module>
+  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\zipfile\__init__.py", line 1854, in write
+    zinfo = ZipInfo.from_file(filename, arcname,
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\zipfile\__init__.py", line 573, in from_file
+    zinfo = cls(arcname, date_time)
+            ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\zipfile\__init__.py", line 398, in __init__
+    raise ValueError('ZIP does not support timestamps before 1980')
+ValueError: ZIP does not support timestamps before 1980
+
+[29.1s]
