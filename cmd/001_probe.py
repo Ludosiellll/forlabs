@@ -1,0 +1,7 @@
+sh(r'"C:\Unity\Editor\Data\Resources\Licensing\Client\Unity.Licensing.Client.exe" --help')
+sh(r'"C:\Unity\Editor\Data\Resources\Licensing\Client\Unity.Licensing.Client.exe" --showEntitlements')
+sh(r'dir C:\Unity\Editor /b')
+sh('powershell -c "Get-PSDrive C | fl Free; Get-CimInstance Win32_VideoController | fl Name"')
+r = subprocess.run([r"C:\Unity\Editor\Unity.exe", "-batchmode", "-quit", "-createProject", r"C:\Labs\t", "-logFile", r"C:\t.log"], timeout=600)
+print("unity rc", r.returncode)
+print(open(r"C:\t.log", encoding="utf-8", errors="replace").read()[-3000:])
