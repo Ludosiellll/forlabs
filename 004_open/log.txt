@@ -1,0 +1,33 @@
+4
+0
+Assets\Editor\Lab4Builder.cs(36,13): warning CS0618: 'AssetDatabase.ImportPackage(string, bool)' is obsolete: 'Use UnityEditor.AssetPackage.Package.Import(string packagePath, bool interactive) instead.'
+Assets\Editor\Lab4Builder.cs(36,13): warning CS0618: 'AssetDatabase.ImportPackage(string, bool)' is obsolete: 'Use UnityEditor.AssetPackage.Package.Import(string packagePath, bool interactive) instead.'
+annel disconnected successfully.
+[Licensing::IpcConnector] LicenseClient-runneradmin channel disconnected successfully.
+Lingering sessions upon destruction of worker manager
+Unity Data Store service was successfully shut down
+UDS shutting down local client system
+AcceleratorClientConnectionCallback - disconnected - :0
+Cleanup mono
+CodeReloadManager destroyed
+Exiting batchmode successfully now!
+[ExitDontLaunchBugReporter] Exiting without the bug reporter. Application will exit with return code 0
+
+5
+0
+
+annel disconnected successfully.
+[Licensing::IpcConnector] LicenseClient-runneradmin channel disconnected successfully.
+Lingering sessions upon destruction of worker manager
+Unity Data Store service was successfully shut down
+UDS shutting down local client system
+AcceleratorClientConnectionCallback - disconnected - :0
+Cleanup mono
+CodeReloadManager destroyed
+Exiting batchmode successfully now!
+[ExitDontLaunchBugReporter] Exiting without the bug reporter. Application will exit with return code 0
+
+[(262928, 'Administrator Privileges Detected', '#32770', (781, 440, 1139, 633)), (131404, 'C:\\ProgramData\\GitHub\\HostedComputeAgent\\hosted-compute-agent', 'CASCADIA_HOSTING_WINDOW_CLASS', (47, 37, 1077, 665)), (65724, 'Program Manager', 'Progman', (0, 0, 1920, 1080))]
+no log
+
+[253.3s]

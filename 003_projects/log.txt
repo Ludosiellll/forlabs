@@ -1,0 +1,92 @@
+C:\Unity\Editor\Data\Resources\PackageManager\ProjectTemplates\com.unity.template.2d-cross-platform-2d-7.0.0.tgz
+C:\Unity\Editor\Data\Resources\PackageManager\ProjectTemplates\com.unity.template.urp-blank-17.2.1.tgz
+Lab4
+0
+ms
+
+Application.AssetDatabase Initial Refresh End
+Scanning for USB devices : 0.501ms
+Initializing Unity extensions:
+[MODES] ModeService[none].Initialize
+[MODES] ModeService[none].LoadModes
+[MODES] Loading mode Default (0) for mode-current-id-Lab4
+Unloading 154 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 7784 unused Assets / (23.0 MB). Loaded Objects now: 8594.
+Memory consumption went from 0.52 GB to 0.50 GB.
+Total: 32.260400 ms (FindLiveObjects: 1.709200 ms CreateObjectMapping: 0.863600 ms MarkObjects: 20.114800 ms  DeleteObjects: 9.133600 ms)
+
+[Licensing::Client] Successfully resolved entitlement details
+Batchmode quit successfully invoked - shutting down!
+Curl error 42: Callback aborted
+[Physics::Module] Cleanup current backend.
+[Physics::Module] Id: <hid>
+Input System module state changed to: ShutdownInProgress.
+Input Polling Thread exited.
+Input System module state changed to: Shutdown.
+[Licensing::IpcConnector] LicenseClient-runneradmin-notifications channel disconnected successfully.
+[Licensing::IpcConnector] LicenseClient-runneradmin channel disconnected successfully.
+Lingering sessions upon destruction of worker manager
+Unity Data Store service was successfully shut down
+UDS shutting down local client system
+AcceleratorClientConnectionCallback - disconnected - :0
+Cleanup mono
+CodeReloadManager destroyed
+Exiting batchmode successfully now!
+[ExitDontLaunchBugReporter] Exiting without the bug reporter. Application will exit with return code 0
+
+Lab5
+0
+ 4.375ms
+	Untracked: 5995.616ms
+
+Application.AssetDatabase Initial Refresh End
+Scanning for USB devices : 0.647ms
+Initializing Unity extensions:
+[MODES] ModeService[none].Initialize
+[MODES] ModeService[none].LoadModes
+[MODES] Loading mode Default (0) for mode-current-id-Lab5
+Unloading 106 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6645 unused Assets / (10.4 MB). Loaded Objects now: 7603.
+Memory consumption went from 414.5 MB to 404.1 MB.
+Total: 26.737800 ms (FindLiveObjects: 1.745000 ms CreateObjectMapping: 1.187000 ms MarkObjects: 12.496000 ms  DeleteObjects: 10.894500 ms)
+
+[Licensing::Client] Successfully resolved entitlement details
+Batchmode quit successfully invoked - shutting down!
+[Physics::Module] Cleanup current backend.
+[Physics::Module] Id: <hid>
+Input System module state changed to: ShutdownInProgress.
+Input Polling Thread exited.
+Input System module state changed to: Shutdown.
+[Licensing::IpcConnector] LicenseClient-runneradmin-notifications channel disconnected successfully.
+[Licensing::IpcConnector] LicenseClient-runneradmin channel disconnected successfully.
+Lingering sessions upon destruction of worker manager
+Unity Data Store service was successfully shut down
+UDS shutting down local client system
+AcceleratorClientConnectionCallback - disconnected - :0
+Cleanup mono
+CodeReloadManager destroyed
+Exiting batchmode successfully now!
+[ExitDontLaunchBugReporter] Exiting without the bug reporter. Application will exit with return code 0
+
+.vsconfig
+Assets
+Lab4.slnx
+Library
+Logs
+Packages
+ProjectSettings
+Unity.2D.Welcome.csproj
+UserSettings
+.vsconfig
+Assembly-CSharp-Editor.csproj
+Assembly-CSharp.csproj
+Assets
+Lab5.slnx
+Library
+Logs
+Packages
+ProjectSettings
+UserSettings
+  rc= 0
+
+[396.5s]

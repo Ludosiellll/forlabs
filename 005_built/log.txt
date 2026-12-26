@@ -1,0 +1,28 @@
+False
+[(393992, 'Unity Editor Software Terms', 'EditorSoftwareTermsWindowClass', (639, 254, 1281, 768)), (131404, 'C:\\ProgramData\\GitHub\\HostedComputeAgent\\hosted-compute-agent', 'CASCADIA_HOSTING_WINDOW_CLASS', (47, 37, 1077, 665)), (65724, 'Program Manager', 'Progman', (0, 0, 1920, 1080))]
+[Licensing::Module] Error: Access token is unavailable; failed to update
+ted to: "LicenseClient-runneradmin" at "2026-12-26T06:35:19.4041549Z"
+[Licensing::Client] Code 10 while verifying Licensing Client signature (process Id: <hid> path: "C:/Unity/Editor/Data/Resources/Licensing/Client/Unity.Licensing.Client.exe")
+[Licensing::Module] LicensingClient has failed validation; ignoring
+[Licensing::Client] Handshaking with LicensingClient:
+  Version:                 1.18.3+d7ffd15
+  Session Id:              <hid>
+  Correlation Id:          <hid>
+  External correlation Id: <hid>
+  Machine Id:              <hid>
+[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-runneradmin" (connect: 0.57s, validation: 0.12s, handshake: 0.10s)
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-runneradmin-notifications" at "2026-12-26T06:35:19.6196286Z"
+[Licensing::Module] Connected to LicensingClient (PId: 7904, launch time: 0.01, total connection time: 0.78s)
+[Licensing::Module] Error: Access token is unavailable; failed to update
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: <hid>
+  Product: Unity Personal
+  Type: ULF
+  Expiration: Unlimited
+[Licensing::Client] Successfully updated license, isAsync: True, time: 0.02
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] Licensing Background thread has ended after 0.85s
+
+
+[309.8s]
