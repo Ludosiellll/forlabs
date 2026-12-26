@@ -1,0 +1,6 @@
+0 1
+NullReferenceException: Object reference not set to an instance of an object
+UnityEngine.StackTraceUtility:ExtractStringFromExceptionInternal(Object, String&, String&)
+ЛР 4: сцена собрана.
+
+[29.2s]
