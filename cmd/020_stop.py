@@ -1,0 +1,1 @@
+G["STOP"] = STOP = True
