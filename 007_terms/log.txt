@@ -1,0 +1,7 @@
+terms True [(197410, 'Opening project...', 'UnitySplashWindow', (672, 229, 1247, 804)), (131404, 'C:\\ProgramData\\GitHub\\HostedComputeAgent\\hosted-compute-agent', 'CASCADIA_HOSTING_WINDOW_CLASS', (47, 37, 1077, 665)), (65724, 'Program Manager', 'Progman', (0, 0, 1920, 1080))]
+False
+[(524636, 'Unofficial Unity source', 'UnityContainerWndClass', (1020, 450, 1602, 710)), (393738, 'Unity', 'UnityContainerWndClass', (0, 0, 1920, 1032)), (197410, 'Opening project...', 'UnitySplashWindow', (672, 229, 1247, 804)), (131404, 'C:\\ProgramData\\GitHub\\HostedComputeAgent\\hosted-compute-agent', 'CASCADIA_HOSTING_WINDOW_CLASS', (47, 37, 1077, 665)), (65724, 'Program Manager', 'Progman', (0, 0, 1920, 1080))]
+[Licensing::Module] Error: Access token is unavailable; failed to update
+			LogAssemblyErrors (6ms)
+
+[116.0s]
